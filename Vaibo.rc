@@ -1,0 +1,47 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_VAIBO ICON "Vaibo.ico"
+
+IDD_ABOUT DIALOGEX 0, 0, 520, 190
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Vaibo"
+FONT 9, "Microsoft YaHei UI", 0, 0, 0x0
+BEGIN
+    ICON            IDI_VAIBO, IDC_STATIC, 20, 18, 32, 32
+    LTEXT           "Vaibo", IDC_ABOUT_NAME, 66, 20, 420, 22
+    LTEXT           "Version", IDC_ABOUT_VER, 66, 46, 420, 20
+    LTEXT           "Description", IDC_ABOUT_DESC, 20, 84, 480, 20
+    LTEXT           "Config", IDC_ABOUT_CFG, 20, 108, 480, 20
+    LTEXT           "Copyright", IDC_ABOUT_COPY, 20, 146, 360, 20
+    DEFPUSHBUTTON   "OK", IDOK, 448, 146, 54, 22
+END
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,0,0,0
+ PRODUCTVERSION 2,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS__WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Grandisoft\0"
+            VALUE "FileDescription", "Vaibo - Scheduled Visit Helper\0"
+            VALUE "FileVersion", "2.0.0.0\0"
+            VALUE "InternalName", "Vaibo\0"
+            VALUE "LegalCopyright", "(c) 2026 Grandisoft\0"
+            VALUE "OriginalFilename", "Vaibo.exe\0"
+            VALUE "ProductName", "Vaibo\0"
+            VALUE "ProductVersion", "2.0.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

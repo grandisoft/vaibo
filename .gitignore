@@ -1,0 +1,7 @@
+.workbuddy/
+*.res
+*.res.o
+Vaibo.ini
+VisitScheduler.*
+proxy_connect.py
+*.log
